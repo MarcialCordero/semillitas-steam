@@ -1,0 +1,1 @@
+Semillitas STEAM V6. Descomprimir y publicar la carpeta completa en Netlify. index.html debe quedar en la raíz. Avance local por navegador, sin cuentas ni certificación remota. Sesiones 2–4 conservadas salvo control de acceso inicial. Los videos originales se incluyen sin edición. Evaluación anterior imprimible conservada como archivo histórico, no enlazada desde sesión 1.
